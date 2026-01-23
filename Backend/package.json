@@ -4,7 +4,7 @@
   "description": "A Library Management System built with Express.js and Sequelize",
   "main": "src/app.js",
   "scripts": {
-    "start": "node Backend/src/app.js",
+    "start": "node src/app.js",
     "dev": "nodemon src/app.js",
     "seed": "node seeds/seed.js",
     "test": "jest --forceExit --detectOpenHandles",
