@@ -1,0 +1,12 @@
+{
+  "services": {
+    "backend": {
+      "root": "Backend",
+      "start": "npm start"
+    },
+    "frontend": {
+      "root": "Frontend",
+      "start": "npm start"
+    }
+  }
+}
