@@ -32,7 +32,7 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(loggerMiddleware);
 
-// Serve static files
+// Serve static files (cover buku)
 app.use('/uploads/books', express.static(path.join(__dirname, '../uploads/books')));
 
 // Routes
@@ -50,16 +50,15 @@ app.use((req, res) => {
 app.use(errorHandlerMiddleware);
 
 // Database sync and server start
-const PORT = process.env.PORT || 3001;
+const PORT = process.env.PORT || 3000;
 
 const startServer = async () => {
   try {
     await sequelize.authenticate();
     console.log('✅ Database connection established');
 
-    // Jangan pakai alter di production
     if (process.env.NODE_ENV === 'development') {
-      await sequelize.sync(); // cukup sync, migration lebih aman
+      await sequelize.sync();
       console.log('✅ Database models synchronized (development mode)');
     } else {
       await sequelize.sync();
