@@ -1,1 +1,0 @@
-web: npm --prefix Backend start
