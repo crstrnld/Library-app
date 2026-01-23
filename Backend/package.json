@@ -10,8 +10,8 @@
     "test": "jest --forceExit --detectOpenHandles",
     "test:watch": "jest --watch --forceExit",
     "test:coverage": "jest --coverage --forceExit",
-    "db: migrate": "sequelize db:migrate",
-    "db: seed": "sequelize db:seed: all"
+    "db:migrate": "sequelize db:migrate",
+    "db:seed": "sequelize db:seed:all"
   },
   "keywords": [
     "library",
